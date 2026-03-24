@@ -1,0 +1,201 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.hotel.booking"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.12.0] C:\Users\Asus\.gradle\caches\transforms-3\9792fb5f9211965b6a257218718f5d13\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.hotel.booking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.12.0] C:\Users\Asus\.gradle\caches\transforms-3\9792fb5f9211965b6a257218718f5d13\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.12.0] C:\Users\Asus\.gradle\caches\transforms-3\9792fb5f9211965b6a257218718f5d13\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.hotel.booking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.12.0] C:\Users\Asus\.gradle\caches\transforms-3\9792fb5f9211965b6a257218718f5d13\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.12.0] C:\Users\Asus\.gradle\caches\transforms-3\9792fb5f9211965b6a257218718f5d13\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:4:5-62:19
+18        android:allowBackup="true"
+18-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:5:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.12.0] C:\Users\Asus\.gradle\caches\transforms-3\9792fb5f9211965b6a257218718f5d13\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:icon="@mipmap/ic_launcher"
+22-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:6:9-43
+23        android:label="@string/app_name"
+23-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:7:9-41
+24        android:roundIcon="@mipmap/ic_launcher_round"
+24-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:8:9-54
+25        android:supportsRtl="true"
+25-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:9:9-35
+26        android:testOnly="true"
+27        android:theme="@style/Theme.HotelBooking" >
+27-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:10:9-50
+28        <activity
+28-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:12:9-20:20
+29            android:name="com.hotel.booking.ui.auth.LoginActivity"
+29-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:13:13-50
+30            android:exported="true"
+30-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:14:13-36
+31            android:windowSoftInputMode="adjustResize" >
+31-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:15:13-55
+32            <intent-filter>
+32-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:16:13-19:29
+33                <action android:name="android.intent.action.MAIN" />
+33-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:17:17-69
+33-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:17:25-66
+34
+35                <category android:name="android.intent.category.LAUNCHER" />
+35-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:18:17-77
+35-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:18:27-74
+36            </intent-filter>
+37        </activity>
+38        <activity
+38-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:22:9-24:40
+39            android:name="com.hotel.booking.ui.user.MainActivity"
+39-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:23:13-49
+40            android:exported="false" />
+40-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:24:13-37
+41        <activity
+41-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:26:9-28:40
+42            android:name="com.hotel.booking.ui.admin.AdminMainActivity"
+42-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:27:13-55
+43            android:exported="false" />
+43-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:28:13-37
+44        <activity
+44-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:30:9-32:40
+45            android:name="com.hotel.booking.ui.user.RoomListActivity"
+45-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:31:13-53
+46            android:exported="false" />
+46-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:32:13-37
+47        <activity
+47-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:34:9-36:40
+48            android:name="com.hotel.booking.ui.user.RoomDetailActivity"
+48-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:35:13-55
+49            android:exported="false" />
+49-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:36:13-37
+50        <activity
+50-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:38:9-40:40
+51            android:name="com.hotel.booking.ui.user.BookingConfirmActivity"
+51-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:39:13-59
+52            android:exported="false" />
+52-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:40:13-37
+53        <activity
+53-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:42:9-44:40
+54            android:name="com.hotel.booking.ui.user.MyBookingsActivity"
+54-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:43:13-55
+55            android:exported="false" />
+55-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:44:13-37
+56        <activity
+56-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:46:9-48:40
+57            android:name="com.hotel.booking.ui.admin.ManageRoomsActivity"
+57-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:47:13-57
+58            android:exported="false" />
+58-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:48:13-37
+59        <activity
+59-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:50:9-52:40
+60            android:name="com.hotel.booking.ui.admin.AddEditRoomActivity"
+60-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:51:13-57
+61            android:exported="false" />
+61-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:52:13-37
+62        <activity
+62-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:54:9-56:40
+63            android:name="com.hotel.booking.ui.admin.AllBookingsActivity"
+63-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:55:13-57
+64            android:exported="false" />
+64-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:56:13-37
+65        <activity
+65-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:58:9-60:40
+66            android:name="com.hotel.booking.ui.auth.RegisterActivity"
+66-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:59:13-53
+67            android:exported="false" />
+67-->C:\Users\Asus\AndroidStudioProjects\HotelBookingApp\app\src\main\AndroidManifest.xml:60:13-37
+68
+69        <provider
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\52360bb086e9cdcb4e4e93fb77e461ea\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+70            android:name="androidx.startup.InitializationProvider"
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\52360bb086e9cdcb4e4e93fb77e461ea\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+71            android:authorities="com.hotel.booking.androidx-startup"
+71-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\52360bb086e9cdcb4e4e93fb77e461ea\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+72            android:exported="false" >
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\52360bb086e9cdcb4e4e93fb77e461ea\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+73            <meta-data
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\52360bb086e9cdcb4e4e93fb77e461ea\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\52360bb086e9cdcb4e4e93fb77e461ea\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+75                android:value="androidx.startup" />
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Asus\.gradle\caches\transforms-3\52360bb086e9cdcb4e4e93fb77e461ea\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Asus\.gradle\caches\transforms-3\2449fed1f80745efc11df162892ca0a8\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+77-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Asus\.gradle\caches\transforms-3\2449fed1f80745efc11df162892ca0a8\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+78                android:value="androidx.startup" />
+78-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Asus\.gradle\caches\transforms-3\2449fed1f80745efc11df162892ca0a8\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+81                android:value="androidx.startup" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+82        </provider>
+83
+84        <uses-library
+84-->[androidx.window:window:1.0.0] C:\Users\Asus\.gradle\caches\transforms-3\910ca2354bcdaa6a4419b484c033fce8\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+85            android:name="androidx.window.extensions"
+85-->[androidx.window:window:1.0.0] C:\Users\Asus\.gradle\caches\transforms-3\910ca2354bcdaa6a4419b484c033fce8\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+86            android:required="false" />
+86-->[androidx.window:window:1.0.0] C:\Users\Asus\.gradle\caches\transforms-3\910ca2354bcdaa6a4419b484c033fce8\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+87        <uses-library
+87-->[androidx.window:window:1.0.0] C:\Users\Asus\.gradle\caches\transforms-3\910ca2354bcdaa6a4419b484c033fce8\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+88            android:name="androidx.window.sidecar"
+88-->[androidx.window:window:1.0.0] C:\Users\Asus\.gradle\caches\transforms-3\910ca2354bcdaa6a4419b484c033fce8\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+89            android:required="false" />
+89-->[androidx.window:window:1.0.0] C:\Users\Asus\.gradle\caches\transforms-3\910ca2354bcdaa6a4419b484c033fce8\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+90
+91        <receiver
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+92            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+93            android:directBootAware="false"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+94            android:enabled="true"
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+95            android:exported="true"
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+96            android:permission="android.permission.DUMP" >
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+98                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+101                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+104                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+107                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Asus\.gradle\caches\transforms-3\28d8fc3e7119a25e8aa3a3a56aa329c3\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+108            </intent-filter>
+109        </receiver>
+110    </application>
+111
+112</manifest>

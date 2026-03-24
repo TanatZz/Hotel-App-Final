@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_all_bookings.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_all_bookings.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_manage_rooms.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_manage_rooms.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_item_booking.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/item_booking.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_main.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_room_list.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_room_list.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/drawable_bg_badge.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_register.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_admin_main.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_admin_main.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_booking_confirm.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_booking_confirm.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_add_edit_room.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_add_edit_room.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_my_bookings.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_my_bookings.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_login.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_activity_room_detail.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/activity_room_detail.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.hotel.booking.app-main-50:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/layout_item_room.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/layout/item_room.xml"
+    },
+    {
+        "merged": "com.hotel.booking.app-merged_res-49:/drawable_spinner_bg.xml.flat",
+        "source": "com.hotel.booking.app-main-50:/drawable/spinner_bg.xml"
+    }
+]
